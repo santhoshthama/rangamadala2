@@ -190,7 +190,7 @@ class ServiceProviderRegister
         $user_id = $model->getUserIdByEmail($provider['email']);
         if (!$user_id) {
             $this->view('service_provider_register', ['errors' => ['Failed to retrieve user ID. Please try again.']]);
-            return;
+            return; 
         }
 
         // Then save serviceprovider profile with user_id
